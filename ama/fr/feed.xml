@@ -7,7 +7,7 @@
 Plongez dans les histoires vraies des AMA Reddit. Une sélection des questions et réponses les plus fascinantes, anonymisées et racontées pour vous, en français. Chaque épisode, un nouvel échange, une nouvelle découverte.]]></description>
     <link>https://open.spotify.com/show/2mShauL2cUfvAND4l03Z9g</link>
     <generator>dapim-podcast</generator>
-    <lastBuildDate>Thu, 19 Nov 2026 06:57:17 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 07:05:08 +0100</lastBuildDate>
     <atom:link href="https://zoobidoo.github.io/dapim-podcast/ama/fr/feed.xml" rel="self" type="application/rss+xml" />
     <author><![CDATA[dapim]]></author>
     <copyright><![CDATA[dapim]]></copyright>
@@ -34,6 +34,26 @@ Plongez dans les histoires vraies des AMA Reddit. Une sélection des questions e
     <podcast:locked owner="hskpodcastadmin@gmail.com">yes</podcast:locked>
     <podcast:guid>b0d8bc56-44a1-5e1e-9892-40e1b5eda30b</podcast:guid>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title><![CDATA[AMA : Hypnose de scène, l'ex-complice dévoile le trucage]]></title>
+      <description><![CDATA[<p>Voix de synthèse générées par intelligence artificielle. Histoire partagée sur Reddit, résumée, traduite et anonymisée : ce ne sont pas les voix des personnes concernées.</p><p>Pendant des années, dans les coulisses de spectacles d'hypnose en boîte de nuit, il a vu, selon lui, comment fonctionne le trucage : des tests du début qui servent surtout à trier les volontaires prêts à jouer le jeu, ceux qui arrêtent et qu'on déclare « sortis de l'hypnose », et des soirs où il montait lui-même sur scène comme faux volontaire. Un ancien participant raconte avoir simulé l'amnésie devant ses amis. Mais beaucoup de témoins le contredisent, et lui-même reconnaît que l'hypnose existe : comment distinguer un vrai état d'hypnose de la pression du groupe ?</p><p>D'après un témoignage « Ask Me Anything » partagé sur Reddit en novembre 2026. Les propos ont été résumés, traduits et anonymisés.</p>]]></description>
+      <link>https://open.spotify.com/show/2mShauL2cUfvAND4l03Z9g</link>
+      <guid isPermaLink="false">histoires-reddit-ama-0036</guid>
+      <dc:creator><![CDATA[dapim]]></dc:creator>
+      <pubDate>Thu, 26 Nov 2026 07:05:08 +0100</pubDate>
+      <enclosure url="https://github.com/zoobidoo/dapim-podcast/releases/download/ama-fr-0036/ep0036_fr.mp3" length="7569701" type="audio/mpeg" />
+      <itunes:summary>Voix de synthèse générées par intelligence artificielle. Histoire partagée sur Reddit, résumée, traduite et anonymisée : ce ne sont pas les voix des personnes concernées.
+
+Pendant des années, dans les coulisses de spectacles d'hypnose en boîte de nuit, il a vu, selon lui, comment fonctionne le trucage : des tests du début qui servent surtout à trier les volontaires prêts à jouer le jeu, ceux qui arrêtent et qu'on déclare « sortis de l'hypnose », et des soirs où il montait lui-même sur scène comme faux volontaire. Un ancien participant raconte avoir simulé l'amnésie devant ses amis. Mais beaucoup de témoins le contredisent, et lui-même reconnaît que l'hypnose existe : comment distinguer un vrai état d'hypnose de la pression du groupe ?
+
+D'après un témoignage « Ask Me Anything » partagé sur Reddit en novembre 2026. Les propos ont été résumés, traduits et anonymisés.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:07:53</itunes:duration>
+      <itunes:image href="https://zoobidoo.github.io/dapim-podcast/ama/fr/cover-3000-v2.jpg" />
+      <itunes:episode>36</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:txt purpose="ai-content">true</podcast:txt>
+    </item>
     <item>
       <title><![CDATA[AMA : Mascotte d'université, personne ne sait que c'est elle]]></title>
       <description><![CDATA[<p>Voix de synthèse générées par intelligence artificielle. Histoire partagée sur Reddit, résumée, traduite et anonymisée : ce ne sont pas les voix des personnes concernées.</p><p>Elle est l'une des sept étudiantes qui se relaient dans le costume de la mascotte d'une grande université américaine. Personne ne doit savoir que c'est elle : ni les athlètes, ni le public, ni même ses colocataires. Elle raconte la chaleur et la soif sous la fourrure, le jour où elle a frappé par accident la présidente de l'université, le conseil d'une autre mascotte qui l'a libérée du trac, et la visite à l'hôpital qui lui fait dire qu'elle ne sait plus si c'est elle qui fait la mascotte, ou la mascotte qui la sauve.</p><p>D'après un témoignage « Ask Me Anything » partagé sur Reddit en novembre 2026. Les propos ont été résumés, traduits et anonymisés.</p>]]></description>
