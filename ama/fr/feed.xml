@@ -7,7 +7,7 @@
 Plongez dans les histoires vraies des AMA Reddit. Une sélection des questions et réponses les plus fascinantes, anonymisées et racontées pour vous, en français. Chaque épisode, un nouvel échange, une nouvelle découverte.]]></description>
     <link>https://open.spotify.com/show/2mShauL2cUfvAND4l03Z9g</link>
     <generator>dapim-podcast</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 12:43:17 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:02:58 +0100</lastBuildDate>
     <atom:link href="https://zoobidoo.github.io/dapim-podcast/ama/fr/feed.xml" rel="self" type="application/rss+xml" />
     <author><![CDATA[dapim]]></author>
     <copyright><![CDATA[dapim]]></copyright>
@@ -34,6 +34,26 @@ Plongez dans les histoires vraies des AMA Reddit. Une sélection des questions e
     <podcast:locked owner="hskpodcastadmin@gmail.com">yes</podcast:locked>
     <podcast:guid>b0d8bc56-44a1-5e1e-9892-40e1b5eda30b</podcast:guid>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title><![CDATA[AMA : Un an sans manger ni boire, et toujours affamée]]></title>
+      <description><![CDATA[<p>Voix de synthèse générées par intelligence artificielle. Histoire partagée sur Reddit, résumée, traduite et anonymisée : ce ne sont pas les voix des personnes concernées.</p><p>À vingt-neuf ans, sans aucun antécédent, une jeune femme fait une complication rarissime d'un virus banal : un caillot qui prive tout son intestin grêle de sang. Il lui en reste trente centimètres. Depuis un an, elle ne mange ni ne boit : elle est nourrie par perfusion, et elle a faim tous les jours. Elle raconte la vie avec trois drains, les amis perdus, une greffe qui ne lui laisse qu'une chance sur deux de vivre plus de cinq ans, et pourquoi elle refuse qu'on ait pitié d'elle.</p><p>D'après un témoignage « Ask Me Anything » partagé sur Reddit en décembre 2026. Les propos ont été résumés, traduits et anonymisés. Ce contenu ne constitue pas un avis médical.</p>]]></description>
+      <link>https://open.spotify.com/show/2mShauL2cUfvAND4l03Z9g</link>
+      <guid isPermaLink="false">histoires-reddit-ama-0038</guid>
+      <dc:creator><![CDATA[dapim]]></dc:creator>
+      <pubDate>Thu, 10 Dec 2026 07:02:58 +0100</pubDate>
+      <enclosure url="https://github.com/zoobidoo/dapim-podcast/releases/download/ama-fr-0038/ep0038_fr.mp3" length="7992676" type="audio/mpeg" />
+      <itunes:summary>Voix de synthèse générées par intelligence artificielle. Histoire partagée sur Reddit, résumée, traduite et anonymisée : ce ne sont pas les voix des personnes concernées.
+
+À vingt-neuf ans, sans aucun antécédent, une jeune femme fait une complication rarissime d'un virus banal : un caillot qui prive tout son intestin grêle de sang. Il lui en reste trente centimètres. Depuis un an, elle ne mange ni ne boit : elle est nourrie par perfusion, et elle a faim tous les jours. Elle raconte la vie avec trois drains, les amis perdus, une greffe qui ne lui laisse qu'une chance sur deux de vivre plus de cinq ans, et pourquoi elle refuse qu'on ait pitié d'elle.
+
+D'après un témoignage « Ask Me Anything » partagé sur Reddit en décembre 2026. Les propos ont été résumés, traduits et anonymisés. Ce contenu ne constitue pas un avis médical.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:08:19</itunes:duration>
+      <itunes:image href="https://zoobidoo.github.io/dapim-podcast/ama/fr/cover-3000-v2.jpg" />
+      <itunes:episode>38</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:txt purpose="ai-content">true</podcast:txt>
+    </item>
     <item>
       <title><![CDATA[AMA : Chez Hermès, il choisissait qui aurait un Birkin]]></title>
       <description><![CDATA[<p>Voix de synthèse générées par intelligence artificielle. Histoire partagée sur Reddit, résumée, traduite et anonymisée : ce ne sont pas les voix des personnes concernées.</p><p>Il a vendu du luxe, deux à trois ans à chaque fois, chez Louis Vuitton, Chanel, Hermès, The Row et Gucci, entre New York, Londres et Los Angeles. Il raconte comment on décide, chez Hermès, à qui proposer un Birkin, pourquoi les clients trop pressants n'en obtiennent jamais, et ce que gagne vraiment un vendeur. Clients odieux, star adorable, cartes de débit à répétition : pourquoi n'achète-t-il presque plus de luxe aujourd'hui ?</p><p>D'après un témoignage « Ask Me Anything » partagé sur Reddit en novembre 2026. Les propos ont été résumés, traduits et anonymisés.</p>]]></description>
